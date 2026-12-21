@@ -1,0 +1,221 @@
+/* Google Fonts for a stylish, modern cafe vibe */
+@import url('https://googleapis.com');
+
+:root {
+  --cafe-primary: #c05621;      /* Warm Terracotta / Spice */
+  --cafe-primary-dark: #9c4221;
+  --cafe-bg: #fdfbf7;           /* Soft Cream Background */
+  --cafe-surface: #ffffff;
+  --cafe-text: #2d241e;         /* Rich Espresso Brown */
+  --cafe-muted: #6e5d52;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--cafe-bg);
+  color: var(--cafe-text);
+  line-height: 1.6;
+}
+
+h1, h2, h5, .my-heading {
+  font-family: 'Playfair Display', serif;
+  color: var(--cafe-text);
+}
+
+/* Navbar Styling */
+.navbar {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 15px rgba(45, 36, 30, 0.05);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.my-heading {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--cafe-primary) !important;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: var(--cafe-text) !important;
+  margin-left: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--cafe-primary) !important;
+}
+
+/* Hero Banner */
+.container-fluid.bg-light {
+  background: linear-gradient(135deg, #fff5eb 0%, #f7e6d4 100%) !important;
+  padding: 5rem 1.5rem !important;
+  border-bottom: 1px solid rgba(192, 86, 33, 0.12);
+}
+
+.display-4 {
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.lead {
+  color: var(--cafe-muted);
+  margin-bottom: 2rem;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--cafe-primary);
+  border-color: var(--cafe-primary);
+  padding: 0.6rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--cafe-primary-dark);
+  border-color: var(--cafe-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(192, 86, 33, 0.25);
+}
+
+.btn-outline-secondary {
+  color: var(--cafe-text);
+  border-color: var(--cafe-text);
+  padding: 0.6rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 500;
+  margin-left: 0.5rem;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--cafe-text);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Section Headings */
+section, .container.mt-4 {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+}
+
+h2 {
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+h2::after {
+  content: '';
+  display: block;
+  width: 50%;
+  height: 3px;
+  background-color: var(--cafe-primary);
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+/* Dish Cards */
+.card {
+  border: none;
+  border-radius: 16px;
+  background-color: var(--cafe-surface);
+  box-shadow: 0 8px 24px rgba(45, 36, 30, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(45, 36, 30, 0.12);
+}
+
+.card-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  color: var(--cafe-muted);
+  margin-bottom: 1.25rem;
+}
+
+.btn-success {
+  background-color: #2f855a;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.9rem;
+  font-weight: 600;
+  align-self: flex-start;
+}
+
+/* Opening Hours Table */
+.table {
+  background-color: var(--cafe-surface);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(45, 36, 30, 0.05);
+}
+
+.table thead {
+  background-color: var(--cafe-text);
+  color: #fff;
+}
+
+.table th, .table td {
+  padding: 1rem 1.25rem;
+  border-color: #f0e8df;
+}
+
+/* Booking Form */
+#book form {
+  background-color: var(--cafe-surface);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(45, 36, 30, 0.06);
+  max-width: 600px;
+}
+
+.form-control, .form-select {
+  border-radius: 10px;
+  border: 1px solid #e2d8ce;
+  padding: 0.7rem 1rem;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--cafe-primary);
+  box-shadow: 0 0 0 0.2rem rgba(192, 86, 33, 0.15);
+}
+
+/* Modal & Footer */
+.modal-content {
+  border: none;
+  border-radius: 16px;
+}
+
+footer.bg-light {
+  background-color: var(--cafe-text) !important;
+  color: #f7e6d4;
+  padding: 2rem 1rem !important;
+  margin-top: 4rem !important;
+}
